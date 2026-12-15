@@ -1,8 +1,8 @@
 class Clamp < Formula
-  desc "Move, fix, list, verify, prune, and manage Claude Code projects"
+  desc "Move Claude Code projects while preserving session history"
   homepage "https://github.com/wsagency/claude-move-project"
-  url "https://github.com/wsagency/claude-move-project/archive/refs/tags/v1.4.1.tar.gz"
-  sha256 "fb8b4347d1c18cc1b7145d81140baf6d8c977f88b248382cc829fceb24230f7e"
+  url "https://github.com/wsagency/claude-move-project/releases/download/v1.4.2/clamp-1.4.2.tar.gz"
+  sha256 "abb2c8fae02513de8d346571863eb135bd8af8f0fe94825e28422f881af60fb9"
   license "MIT"
 
   def install
@@ -10,6 +10,6 @@ class Clamp < Formula
   end
 
   test do
-    assert_match "clamp v#{version}", shell_output("#{bin}/clamp --version")
+    assert_match version.to_s, shell_output("#{bin}/clamp --version")
   end
 end
