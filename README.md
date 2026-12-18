@@ -1,17 +1,17 @@
 # homebrew-tap
 
-Homebrew tap for [clamp](https://github.com/wsagency/claude-move-project) (**CL**aude **A**I **M**ove **P**roject).
+Homebrew tap for [clamp](https://github.com/klukacin/claude-move-project) (**CL**aude **A**I **M**ove **P**roject).
 
 ## Installation
 
 ```bash
-brew install wsagency/tap/clamp
+brew install klukacin/tap/clamp
 ```
 
 Or tap first, then install:
 
 ```bash
-brew tap wsagency/tap
+brew tap klukacin/tap
 brew install clamp
 ```
 
@@ -23,13 +23,13 @@ brew install clamp
 
 ## Updating the formula after a new release
 
-After merging a PR and creating a new release in `wsagency/claude-move-project`:
+After merging a PR and creating a new release in `klukacin/claude-move-project`:
 
 1. Bump `VERSION` in `clamp`, commit, and push to main
 2. Create a GitHub release/tag (e.g. `gh release create v1.4.0 --title "v1.4.0" --generate-notes`)
 3. Get the sha256 of the new tarball:
    ```bash
-   curl -sL https://github.com/wsagency/claude-move-project/archive/refs/tags/v1.4.0.tar.gz | shasum -a 256
+   curl -sL https://github.com/klukacin/claude-move-project/archive/refs/tags/v1.4.0.tar.gz | shasum -a 256
    ```
 4. Update `Formula/clamp.rb` in this repo with the new `url` and `sha256`
 5. Commit and push to this repo
